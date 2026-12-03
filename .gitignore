@@ -1,0 +1,19 @@
+# Measurement data, antenna patterns, and transmit-power logs
+data/raw/
+matlab/patterns/
+matlab/processing/*/*.csv
+matlab/processing/*/*.mat
+matlab/processing/*/*.DAT
+matlab/processing/*/*.dat
+
+# Outputs of the processing scripts
+matlab/processing/*/Results/
+matlab/processing/*/Figures/
+
+# MATLAB, editors, and operating systems
+*.asv
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,517 @@
+band_ghz,los_class,fold,model,link_id,energy_score
+142/145.5,LOS,0,"joint model, both campaigns",USC|145.5|LOS|TX1|RX3,0.671783
+142/145.5,LOS,0,"joint model, both campaigns",USC|145.5|LOS|TX1|RX4,0.745403
+142/145.5,LOS,0,"joint model, both campaigns",USC|145.5|LOS|TX1|RX7,1.310447
+142/145.5,LOS,0,"joint model, both campaigns",USC|145.5|LOS|TX1|RX8,0.678927
+142/145.5,LOS,0,"joint model, both campaigns",USC|145.5|LOS|TX1|RX11,0.899381
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX1|RX1,1.281423
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX1|RX5,1.815341
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX1|RX27,1.471438
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX1|RX31,1.135888
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX2|RX36,1.135273
+142/145.5,LOS,0,"joint model, both campaigns",NYU|142.0|LOS|TX6|RX1,0.754318
+142/145.5,LOS,0,"joint model, NYU only",USC|145.5|LOS|TX1|RX3,1.089039
+142/145.5,LOS,0,"joint model, NYU only",USC|145.5|LOS|TX1|RX4,1.157883
+142/145.5,LOS,0,"joint model, NYU only",USC|145.5|LOS|TX1|RX7,1.599920
+142/145.5,LOS,0,"joint model, NYU only",USC|145.5|LOS|TX1|RX8,1.075368
+142/145.5,LOS,0,"joint model, NYU only",USC|145.5|LOS|TX1|RX11,1.087441
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX1|RX1,0.894252
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX1|RX5,1.496709
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX1|RX27,1.190180
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX1|RX31,0.804551
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX2|RX36,0.783107
+142/145.5,LOS,0,"joint model, NYU only",NYU|142.0|LOS|TX6|RX1,0.707615
+142/145.5,LOS,0,"joint model, USC only",USC|145.5|LOS|TX1|RX3,0.360215
+142/145.5,LOS,0,"joint model, USC only",USC|145.5|LOS|TX1|RX4,0.529447
+142/145.5,LOS,0,"joint model, USC only",USC|145.5|LOS|TX1|RX7,1.248374
+142/145.5,LOS,0,"joint model, USC only",USC|145.5|LOS|TX1|RX8,0.398711
+142/145.5,LOS,0,"joint model, USC only",USC|145.5|LOS|TX1|RX11,1.033585
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX1|RX1,2.184234
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX1|RX5,2.626545
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX1|RX27,2.264521
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX1|RX31,1.987677
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX2|RX36,2.011532
+142/145.5,LOS,0,"joint model, USC only",NYU|142.0|LOS|TX6|RX1,1.286873
+142/145.5,LOS,0,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX3,0.676697
+142/145.5,LOS,0,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX4,0.750824
+142/145.5,LOS,0,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX7,1.309393
+142/145.5,LOS,0,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX8,0.682717
+142/145.5,LOS,0,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX11,0.897921
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX1|RX1,1.311670
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX1|RX5,1.838011
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX1|RX27,1.498179
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX1|RX31,1.162924
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX2|RX36,1.161866
+142/145.5,LOS,0,"pooled marginals, no correlation",NYU|142.0|LOS|TX6|RX1,0.766111
+142/145.5,LOS,0,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX3,0.554065
+142/145.5,LOS,0,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX4,0.669168
+142/145.5,LOS,0,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX7,1.260960
+142/145.5,LOS,0,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX8,0.565535
+142/145.5,LOS,0,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX11,0.887691
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX1|RX1,1.373358
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX1|RX5,1.893935
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX1|RX27,1.553859
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX1|RX31,1.223559
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX2|RX36,1.224337
+142/145.5,LOS,0,equal mixture of the two campaign models,NYU|142.0|LOS|TX6|RX1,0.823194
+142/145.5,LOS,0,resampled training vectors,USC|145.5|LOS|TX1|RX3,0.665652
+142/145.5,LOS,0,resampled training vectors,USC|145.5|LOS|TX1|RX4,0.759232
+142/145.5,LOS,0,resampled training vectors,USC|145.5|LOS|TX1|RX7,1.267870
+142/145.5,LOS,0,resampled training vectors,USC|145.5|LOS|TX1|RX8,0.672209
+142/145.5,LOS,0,resampled training vectors,USC|145.5|LOS|TX1|RX11,0.980867
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX1|RX1,1.236744
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX1|RX5,1.746829
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX1|RX27,1.417344
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX1|RX31,1.048117
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX2|RX36,1.054100
+142/145.5,LOS,0,resampled training vectors,NYU|142.0|LOS|TX6|RX1,0.744840
+142/145.5,LOS,1,"joint model, both campaigns",USC|145.5|LOS|TX1|RX5,0.942638
+142/145.5,LOS,1,"joint model, both campaigns",USC|145.5|LOS|TX1|RX9,0.857635
+142/145.5,LOS,1,"joint model, both campaigns",USC|145.5|LOS|TX1|RX10,1.001572
+142/145.5,LOS,1,"joint model, both campaigns",USC|145.5|LOS|TX1|RX12,1.200855
+142/145.5,LOS,1,"joint model, both campaigns",NYU|142.0|LOS|TX1|RX23,3.139616
+142/145.5,LOS,1,"joint model, both campaigns",NYU|142.0|LOS|TX2|RX35,1.155658
+142/145.5,LOS,1,"joint model, both campaigns",NYU|142.0|LOS|TX3|RX35,3.439066
+142/145.5,LOS,1,"joint model, both campaigns",NYU|142.0|LOS|TX4|RX37,1.155120
+142/145.5,LOS,1,"joint model, both campaigns",NYU|142.0|LOS|TX5|RX3,1.222194
+142/145.5,LOS,1,"joint model, NYU only",USC|145.5|LOS|TX1|RX5,2.149947
+142/145.5,LOS,1,"joint model, NYU only",USC|145.5|LOS|TX1|RX9,2.026688
+142/145.5,LOS,1,"joint model, NYU only",USC|145.5|LOS|TX1|RX10,2.212453
+142/145.5,LOS,1,"joint model, NYU only",USC|145.5|LOS|TX1|RX12,2.225993
+142/145.5,LOS,1,"joint model, NYU only",NYU|142.0|LOS|TX1|RX23,4.041455
+142/145.5,LOS,1,"joint model, NYU only",NYU|142.0|LOS|TX2|RX35,0.768431
+142/145.5,LOS,1,"joint model, NYU only",NYU|142.0|LOS|TX3|RX35,4.402616
+142/145.5,LOS,1,"joint model, NYU only",NYU|142.0|LOS|TX4|RX37,2.247359
+142/145.5,LOS,1,"joint model, NYU only",NYU|142.0|LOS|TX5|RX3,0.879590
+142/145.5,LOS,1,"joint model, USC only",USC|145.5|LOS|TX1|RX5,0.453126
+142/145.5,LOS,1,"joint model, USC only",USC|145.5|LOS|TX1|RX9,0.415315
+142/145.5,LOS,1,"joint model, USC only",USC|145.5|LOS|TX1|RX10,0.521879
+142/145.5,LOS,1,"joint model, USC only",USC|145.5|LOS|TX1|RX12,0.957788
+142/145.5,LOS,1,"joint model, USC only",NYU|142.0|LOS|TX1|RX23,3.129888
+142/145.5,LOS,1,"joint model, USC only",NYU|142.0|LOS|TX2|RX35,2.370941
+142/145.5,LOS,1,"joint model, USC only",NYU|142.0|LOS|TX3|RX35,3.376084
+142/145.5,LOS,1,"joint model, USC only",NYU|142.0|LOS|TX4|RX37,0.860695
+142/145.5,LOS,1,"joint model, USC only",NYU|142.0|LOS|TX5|RX3,2.340045
+142/145.5,LOS,1,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX5,0.974580
+142/145.5,LOS,1,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX9,0.886510
+142/145.5,LOS,1,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX10,1.038584
+142/145.5,LOS,1,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX12,1.211762
+142/145.5,LOS,1,"pooled marginals, no correlation",NYU|142.0|LOS|TX1|RX23,3.086067
+142/145.5,LOS,1,"pooled marginals, no correlation",NYU|142.0|LOS|TX2|RX35,1.168468
+142/145.5,LOS,1,"pooled marginals, no correlation",NYU|142.0|LOS|TX3|RX35,3.401656
+142/145.5,LOS,1,"pooled marginals, no correlation",NYU|142.0|LOS|TX4|RX37,1.158252
+142/145.5,LOS,1,"pooled marginals, no correlation",NYU|142.0|LOS|TX5|RX3,1.208155
+142/145.5,LOS,1,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX5,0.889920
+142/145.5,LOS,1,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX9,0.809850
+142/145.5,LOS,1,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX10,0.954831
+142/145.5,LOS,1,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX12,1.178704
+142/145.5,LOS,1,equal mixture of the two campaign models,NYU|142.0|LOS|TX1|RX23,3.175062
+142/145.5,LOS,1,equal mixture of the two campaign models,NYU|142.0|LOS|TX2|RX35,1.156679
+142/145.5,LOS,1,equal mixture of the two campaign models,NYU|142.0|LOS|TX3|RX35,3.474133
+142/145.5,LOS,1,equal mixture of the two campaign models,NYU|142.0|LOS|TX4|RX37,1.143134
+142/145.5,LOS,1,equal mixture of the two campaign models,NYU|142.0|LOS|TX5|RX3,1.196320
+142/145.5,LOS,1,resampled training vectors,USC|145.5|LOS|TX1|RX5,0.974621
+142/145.5,LOS,1,resampled training vectors,USC|145.5|LOS|TX1|RX9,0.895284
+142/145.5,LOS,1,resampled training vectors,USC|145.5|LOS|TX1|RX10,1.042770
+142/145.5,LOS,1,resampled training vectors,USC|145.5|LOS|TX1|RX12,1.241465
+142/145.5,LOS,1,resampled training vectors,NYU|142.0|LOS|TX1|RX23,3.274025
+142/145.5,LOS,1,resampled training vectors,NYU|142.0|LOS|TX2|RX35,1.038925
+142/145.5,LOS,1,resampled training vectors,NYU|142.0|LOS|TX3|RX35,3.575725
+142/145.5,LOS,1,resampled training vectors,NYU|142.0|LOS|TX4|RX37,1.225579
+142/145.5,LOS,1,resampled training vectors,NYU|142.0|LOS|TX5|RX3,1.100595
+142/145.5,LOS,2,"joint model, both campaigns",USC|145.5|LOS|TX1|RX1,2.100089
+142/145.5,LOS,2,"joint model, both campaigns",USC|145.5|LOS|TX1|RX2,1.176502
+142/145.5,LOS,2,"joint model, both campaigns",USC|145.5|LOS|TX1|RX6,1.990374
+142/145.5,LOS,2,"joint model, both campaigns",USC|145.5|LOS|TX1|RX13,1.300528
+142/145.5,LOS,2,"joint model, both campaigns",NYU|142.0|LOS|TX2|RX1,1.448337
+142/145.5,LOS,2,"joint model, both campaigns",NYU|142.0|LOS|TX3|RX36,1.620982
+142/145.5,LOS,2,"joint model, both campaigns",NYU|142.0|LOS|TX3|RX37,2.888622
+142/145.5,LOS,2,"joint model, both campaigns",NYU|142.0|LOS|TX4|RX3,1.092082
+142/145.5,LOS,2,"joint model, both campaigns",NYU|142.0|LOS|TX5|RX35,2.133267
+142/145.5,LOS,2,"joint model, NYU only",USC|145.5|LOS|TX1|RX1,2.475582
+142/145.5,LOS,2,"joint model, NYU only",USC|145.5|LOS|TX1|RX2,1.506340
+142/145.5,LOS,2,"joint model, NYU only",USC|145.5|LOS|TX1|RX6,2.345234
+142/145.5,LOS,2,"joint model, NYU only",USC|145.5|LOS|TX1|RX13,1.814959
+142/145.5,LOS,2,"joint model, NYU only",NYU|142.0|LOS|TX2|RX1,1.150248
+142/145.5,LOS,2,"joint model, NYU only",NYU|142.0|LOS|TX3|RX36,1.108992
+142/145.5,LOS,2,"joint model, NYU only",NYU|142.0|LOS|TX3|RX37,2.276580
+142/145.5,LOS,2,"joint model, NYU only",NYU|142.0|LOS|TX4|RX3,0.990049
+142/145.5,LOS,2,"joint model, NYU only",NYU|142.0|LOS|TX5|RX35,1.939100
+142/145.5,LOS,2,"joint model, USC only",USC|145.5|LOS|TX1|RX1,2.032935
+142/145.5,LOS,2,"joint model, USC only",USC|145.5|LOS|TX1|RX2,1.074051
+142/145.5,LOS,2,"joint model, USC only",USC|145.5|LOS|TX1|RX6,1.925350
+142/145.5,LOS,2,"joint model, USC only",USC|145.5|LOS|TX1|RX13,0.937231
+142/145.5,LOS,2,"joint model, USC only",NYU|142.0|LOS|TX2|RX1,2.290366
+142/145.5,LOS,2,"joint model, USC only",NYU|142.0|LOS|TX3|RX36,2.648021
+142/145.5,LOS,2,"joint model, USC only",NYU|142.0|LOS|TX3|RX37,3.966835
+142/145.5,LOS,2,"joint model, USC only",NYU|142.0|LOS|TX4|RX3,1.744849
+142/145.5,LOS,2,"joint model, USC only",NYU|142.0|LOS|TX5|RX35,2.831544
+142/145.5,LOS,2,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX1,2.100286
+142/145.5,LOS,2,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX2,1.183950
+142/145.5,LOS,2,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX6,1.977655
+142/145.5,LOS,2,"pooled marginals, no correlation",USC|145.5|LOS|TX1|RX13,1.306286
+142/145.5,LOS,2,"pooled marginals, no correlation",NYU|142.0|LOS|TX2|RX1,1.456349
+142/145.5,LOS,2,"pooled marginals, no correlation",NYU|142.0|LOS|TX3|RX36,1.620800
+142/145.5,LOS,2,"pooled marginals, no correlation",NYU|142.0|LOS|TX3|RX37,2.876816
+142/145.5,LOS,2,"pooled marginals, no correlation",NYU|142.0|LOS|TX4|RX3,1.095238
+142/145.5,LOS,2,"pooled marginals, no correlation",NYU|142.0|LOS|TX5|RX35,2.163257
+142/145.5,LOS,2,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX1,2.081652
+142/145.5,LOS,2,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX2,1.114297
+142/145.5,LOS,2,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX6,1.961006
+142/145.5,LOS,2,equal mixture of the two campaign models,USC|145.5|LOS|TX1|RX13,1.202571
+142/145.5,LOS,2,equal mixture of the two campaign models,NYU|142.0|LOS|TX2|RX1,1.543719
+142/145.5,LOS,2,equal mixture of the two campaign models,NYU|142.0|LOS|TX3|RX36,1.702386
+142/145.5,LOS,2,equal mixture of the two campaign models,NYU|142.0|LOS|TX3|RX37,2.942956
+142/145.5,LOS,2,equal mixture of the two campaign models,NYU|142.0|LOS|TX4|RX3,1.185840
+142/145.5,LOS,2,equal mixture of the two campaign models,NYU|142.0|LOS|TX5|RX35,2.208520
+142/145.5,LOS,2,resampled training vectors,USC|145.5|LOS|TX1|RX1,2.193501
+142/145.5,LOS,2,resampled training vectors,USC|145.5|LOS|TX1|RX2,1.196872
+142/145.5,LOS,2,resampled training vectors,USC|145.5|LOS|TX1|RX6,2.049449
+142/145.5,LOS,2,resampled training vectors,USC|145.5|LOS|TX1|RX13,1.304233
+142/145.5,LOS,2,resampled training vectors,NYU|142.0|LOS|TX2|RX1,1.344826
+142/145.5,LOS,2,resampled training vectors,NYU|142.0|LOS|TX3|RX36,1.664034
+142/145.5,LOS,2,resampled training vectors,NYU|142.0|LOS|TX3|RX37,2.981320
+142/145.5,LOS,2,resampled training vectors,NYU|142.0|LOS|TX4|RX3,1.008842
+142/145.5,LOS,2,resampled training vectors,NYU|142.0|LOS|TX5|RX35,2.081936
+142/145.5,NLOS,0,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX4,1.013318
+142/145.5,NLOS,0,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX7,1.326292
+142/145.5,NLOS,0,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX11,0.954443
+142/145.5,NLOS,0,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX12,1.374333
+142/145.5,NLOS,0,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX13,1.103805
+142/145.5,NLOS,0,"joint model, both campaigns",NYU|142.0|NLOS|TX1|RX9,1.870308
+142/145.5,NLOS,0,"joint model, both campaigns",NYU|142.0|NLOS|TX1|RX14,1.793631
+142/145.5,NLOS,0,"joint model, both campaigns",NYU|142.0|NLOS|TX1|RX16,1.523308
+142/145.5,NLOS,0,"joint model, both campaigns",NYU|142.0|NLOS|TX6|RX39,1.474038
+142/145.5,NLOS,0,"joint model, NYU only",USC|145.5|NLOS|TX1|RX4,1.163346
+142/145.5,NLOS,0,"joint model, NYU only",USC|145.5|NLOS|TX1|RX7,1.426182
+142/145.5,NLOS,0,"joint model, NYU only",USC|145.5|NLOS|TX1|RX11,1.226484
+142/145.5,NLOS,0,"joint model, NYU only",USC|145.5|NLOS|TX1|RX12,1.397977
+142/145.5,NLOS,0,"joint model, NYU only",USC|145.5|NLOS|TX1|RX13,1.453594
+142/145.5,NLOS,0,"joint model, NYU only",NYU|142.0|NLOS|TX1|RX9,1.599399
+142/145.5,NLOS,0,"joint model, NYU only",NYU|142.0|NLOS|TX1|RX14,1.504210
+142/145.5,NLOS,0,"joint model, NYU only",NYU|142.0|NLOS|TX1|RX16,1.237339
+142/145.5,NLOS,0,"joint model, NYU only",NYU|142.0|NLOS|TX6|RX39,2.060422
+142/145.5,NLOS,0,"joint model, USC only",USC|145.5|NLOS|TX1|RX4,1.158073
+142/145.5,NLOS,0,"joint model, USC only",USC|145.5|NLOS|TX1|RX7,1.534059
+142/145.5,NLOS,0,"joint model, USC only",USC|145.5|NLOS|TX1|RX11,0.992109
+142/145.5,NLOS,0,"joint model, USC only",USC|145.5|NLOS|TX1|RX12,1.660822
+142/145.5,NLOS,0,"joint model, USC only",USC|145.5|NLOS|TX1|RX13,1.059299
+142/145.5,NLOS,0,"joint model, USC only",NYU|142.0|NLOS|TX1|RX9,2.461931
+142/145.5,NLOS,0,"joint model, USC only",NYU|142.0|NLOS|TX1|RX14,2.402520
+142/145.5,NLOS,0,"joint model, USC only",NYU|142.0|NLOS|TX1|RX16,2.140382
+142/145.5,NLOS,0,"joint model, USC only",NYU|142.0|NLOS|TX6|RX39,1.034724
+142/145.5,NLOS,0,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX4,1.035677
+142/145.5,NLOS,0,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX7,1.353130
+142/145.5,NLOS,0,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX11,0.949907
+142/145.5,NLOS,0,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX12,1.386639
+142/145.5,NLOS,0,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX13,1.110125
+142/145.5,NLOS,0,"pooled marginals, no correlation",NYU|142.0|NLOS|TX1|RX9,1.847973
+142/145.5,NLOS,0,"pooled marginals, no correlation",NYU|142.0|NLOS|TX1|RX14,1.763512
+142/145.5,NLOS,0,"pooled marginals, no correlation",NYU|142.0|NLOS|TX1|RX16,1.507553
+142/145.5,NLOS,0,"pooled marginals, no correlation",NYU|142.0|NLOS|TX6|RX39,1.457447
+142/145.5,NLOS,0,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX4,1.021675
+142/145.5,NLOS,0,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX7,1.341825
+142/145.5,NLOS,0,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX11,0.972503
+142/145.5,NLOS,0,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX12,1.392428
+142/145.5,NLOS,0,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX13,1.118435
+142/145.5,NLOS,0,equal mixture of the two campaign models,NYU|142.0|NLOS|TX1|RX9,1.892215
+142/145.5,NLOS,0,equal mixture of the two campaign models,NYU|142.0|NLOS|TX1|RX14,1.813741
+142/145.5,NLOS,0,equal mixture of the two campaign models,NYU|142.0|NLOS|TX1|RX16,1.548771
+142/145.5,NLOS,0,equal mixture of the two campaign models,NYU|142.0|NLOS|TX6|RX39,1.407793
+142/145.5,NLOS,0,resampled training vectors,USC|145.5|NLOS|TX1|RX4,1.018640
+142/145.5,NLOS,0,resampled training vectors,USC|145.5|NLOS|TX1|RX7,1.438420
+142/145.5,NLOS,0,resampled training vectors,USC|145.5|NLOS|TX1|RX11,1.003876
+142/145.5,NLOS,0,resampled training vectors,USC|145.5|NLOS|TX1|RX12,1.498490
+142/145.5,NLOS,0,resampled training vectors,USC|145.5|NLOS|TX1|RX13,1.105127
+142/145.5,NLOS,0,resampled training vectors,NYU|142.0|NLOS|TX1|RX9,1.967515
+142/145.5,NLOS,0,resampled training vectors,NYU|142.0|NLOS|TX1|RX14,1.898110
+142/145.5,NLOS,0,resampled training vectors,NYU|142.0|NLOS|TX1|RX16,1.621081
+142/145.5,NLOS,0,resampled training vectors,NYU|142.0|NLOS|TX6|RX39,1.395927
+142/145.5,NLOS,1,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX1,1.345691
+142/145.5,NLOS,1,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX5,1.668066
+142/145.5,NLOS,1,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX8,3.158027
+142/145.5,NLOS,1,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX9,0.921412
+142/145.5,NLOS,1,"joint model, both campaigns",NYU|142.0|NLOS|TX1|RX18,1.936124
+142/145.5,NLOS,1,"joint model, both campaigns",NYU|142.0|NLOS|TX4|RX38,3.529966
+142/145.5,NLOS,1,"joint model, both campaigns",NYU|142.0|NLOS|TX5|RX1,1.817052
+142/145.5,NLOS,1,"joint model, both campaigns",NYU|142.0|NLOS|TX6|RX40,1.162200
+142/145.5,NLOS,1,"joint model, NYU only",USC|145.5|NLOS|TX1|RX1,1.758578
+142/145.5,NLOS,1,"joint model, NYU only",USC|145.5|NLOS|TX1|RX5,1.857093
+142/145.5,NLOS,1,"joint model, NYU only",USC|145.5|NLOS|TX1|RX8,3.254713
+142/145.5,NLOS,1,"joint model, NYU only",USC|145.5|NLOS|TX1|RX9,1.229119
+142/145.5,NLOS,1,"joint model, NYU only",NYU|142.0|NLOS|TX1|RX18,1.979054
+142/145.5,NLOS,1,"joint model, NYU only",NYU|142.0|NLOS|TX4|RX38,3.547778
+142/145.5,NLOS,1,"joint model, NYU only",NYU|142.0|NLOS|TX5|RX1,1.765282
+142/145.5,NLOS,1,"joint model, NYU only",NYU|142.0|NLOS|TX6|RX40,0.915455
+142/145.5,NLOS,1,"joint model, USC only",USC|145.5|NLOS|TX1|RX1,1.042938
+142/145.5,NLOS,1,"joint model, USC only",USC|145.5|NLOS|TX1|RX5,1.620672
+142/145.5,NLOS,1,"joint model, USC only",USC|145.5|NLOS|TX1|RX8,3.195318
+142/145.5,NLOS,1,"joint model, USC only",USC|145.5|NLOS|TX1|RX9,0.712401
+142/145.5,NLOS,1,"joint model, USC only",NYU|142.0|NLOS|TX1|RX18,2.080909
+142/145.5,NLOS,1,"joint model, USC only",NYU|142.0|NLOS|TX4|RX38,3.700066
+142/145.5,NLOS,1,"joint model, USC only",NYU|142.0|NLOS|TX5|RX1,2.004571
+142/145.5,NLOS,1,"joint model, USC only",NYU|142.0|NLOS|TX6|RX40,1.566525
+142/145.5,NLOS,1,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX1,1.339850
+142/145.5,NLOS,1,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX5,1.666266
+142/145.5,NLOS,1,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX8,3.160492
+142/145.5,NLOS,1,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX9,0.936945
+142/145.5,NLOS,1,"pooled marginals, no correlation",NYU|142.0|NLOS|TX1|RX18,1.949742
+142/145.5,NLOS,1,"pooled marginals, no correlation",NYU|142.0|NLOS|TX4|RX38,3.517460
+142/145.5,NLOS,1,"pooled marginals, no correlation",NYU|142.0|NLOS|TX5|RX1,1.778353
+142/145.5,NLOS,1,"pooled marginals, no correlation",NYU|142.0|NLOS|TX6|RX40,1.127351
+142/145.5,NLOS,1,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX1,1.326029
+142/145.5,NLOS,1,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX5,1.663839
+142/145.5,NLOS,1,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX8,3.150189
+142/145.5,NLOS,1,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX9,0.895986
+142/145.5,NLOS,1,equal mixture of the two campaign models,NYU|142.0|NLOS|TX1|RX18,1.955177
+142/145.5,NLOS,1,equal mixture of the two campaign models,NYU|142.0|NLOS|TX4|RX38,3.549188
+142/145.5,NLOS,1,equal mixture of the two campaign models,NYU|142.0|NLOS|TX5|RX1,1.810086
+142/145.5,NLOS,1,equal mixture of the two campaign models,NYU|142.0|NLOS|TX6|RX40,1.166506
+142/145.5,NLOS,1,resampled training vectors,USC|145.5|NLOS|TX1|RX1,1.285977
+142/145.5,NLOS,1,resampled training vectors,USC|145.5|NLOS|TX1|RX5,1.630706
+142/145.5,NLOS,1,resampled training vectors,USC|145.5|NLOS|TX1|RX8,3.186831
+142/145.5,NLOS,1,resampled training vectors,USC|145.5|NLOS|TX1|RX9,0.923843
+142/145.5,NLOS,1,resampled training vectors,NYU|142.0|NLOS|TX1|RX18,1.917307
+142/145.5,NLOS,1,resampled training vectors,NYU|142.0|NLOS|TX4|RX38,3.545783
+142/145.5,NLOS,1,resampled training vectors,NYU|142.0|NLOS|TX5|RX1,1.896895
+142/145.5,NLOS,1,resampled training vectors,NYU|142.0|NLOS|TX6|RX40,1.281165
+142/145.5,NLOS,2,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX2,0.950135
+142/145.5,NLOS,2,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX3,0.882865
+142/145.5,NLOS,2,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX6,1.018483
+142/145.5,NLOS,2,"joint model, both campaigns",USC|145.5|NLOS|TX1|RX10,0.841838
+142/145.5,NLOS,2,"joint model, both campaigns",NYU|142.0|NLOS|TX3|RX1,0.888573
+142/145.5,NLOS,2,"joint model, both campaigns",NYU|142.0|NLOS|TX4|RX1,2.030828
+142/145.5,NLOS,2,"joint model, both campaigns",NYU|142.0|NLOS|TX5|RX10,1.569454
+142/145.5,NLOS,2,"joint model, NYU only",USC|145.5|NLOS|TX1|RX2,1.428789
+142/145.5,NLOS,2,"joint model, NYU only",USC|145.5|NLOS|TX1|RX3,1.317124
+142/145.5,NLOS,2,"joint model, NYU only",USC|145.5|NLOS|TX1|RX6,1.141637
+142/145.5,NLOS,2,"joint model, NYU only",USC|145.5|NLOS|TX1|RX10,1.198828
+142/145.5,NLOS,2,"joint model, NYU only",NYU|142.0|NLOS|TX3|RX1,1.057504
+142/145.5,NLOS,2,"joint model, NYU only",NYU|142.0|NLOS|TX4|RX1,2.338871
+142/145.5,NLOS,2,"joint model, NYU only",NYU|142.0|NLOS|TX5|RX10,2.097805
+142/145.5,NLOS,2,"joint model, USC only",USC|145.5|NLOS|TX1|RX2,0.682265
+142/145.5,NLOS,2,"joint model, USC only",USC|145.5|NLOS|TX1|RX3,0.665967
+142/145.5,NLOS,2,"joint model, USC only",USC|145.5|NLOS|TX1|RX6,1.145859
+142/145.5,NLOS,2,"joint model, USC only",USC|145.5|NLOS|TX1|RX10,0.708206
+142/145.5,NLOS,2,"joint model, USC only",NYU|142.0|NLOS|TX3|RX1,1.051523
+142/145.5,NLOS,2,"joint model, USC only",NYU|142.0|NLOS|TX4|RX1,1.985589
+142/145.5,NLOS,2,"joint model, USC only",NYU|142.0|NLOS|TX5|RX10,1.253039
+142/145.5,NLOS,2,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX2,0.950971
+142/145.5,NLOS,2,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX3,0.882034
+142/145.5,NLOS,2,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX6,1.034361
+142/145.5,NLOS,2,"pooled marginals, no correlation",USC|145.5|NLOS|TX1|RX10,0.834712
+142/145.5,NLOS,2,"pooled marginals, no correlation",NYU|142.0|NLOS|TX3|RX1,0.887879
+142/145.5,NLOS,2,"pooled marginals, no correlation",NYU|142.0|NLOS|TX4|RX1,2.007486
+142/145.5,NLOS,2,"pooled marginals, no correlation",NYU|142.0|NLOS|TX5|RX10,1.554788
+142/145.5,NLOS,2,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX2,0.922781
+142/145.5,NLOS,2,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX3,0.857956
+142/145.5,NLOS,2,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX6,1.011749
+142/145.5,NLOS,2,equal mixture of the two campaign models,USC|145.5|NLOS|TX1|RX10,0.821065
+142/145.5,NLOS,2,equal mixture of the two campaign models,NYU|142.0|NLOS|TX3|RX1,0.921547
+142/145.5,NLOS,2,equal mixture of the two campaign models,NYU|142.0|NLOS|TX4|RX1,2.026278
+142/145.5,NLOS,2,equal mixture of the two campaign models,NYU|142.0|NLOS|TX5|RX10,1.543204
+142/145.5,NLOS,2,resampled training vectors,USC|145.5|NLOS|TX1|RX2,0.929025
+142/145.5,NLOS,2,resampled training vectors,USC|145.5|NLOS|TX1|RX3,0.880594
+142/145.5,NLOS,2,resampled training vectors,USC|145.5|NLOS|TX1|RX6,0.985312
+142/145.5,NLOS,2,resampled training vectors,USC|145.5|NLOS|TX1|RX10,0.911292
+142/145.5,NLOS,2,resampled training vectors,NYU|142.0|NLOS|TX3|RX1,0.998309
+142/145.5,NLOS,2,resampled training vectors,NYU|142.0|NLOS|TX4|RX1,2.113808
+142/145.5,NLOS,2,resampled training vectors,NYU|142.0|NLOS|TX5|RX10,1.605674
+6.75,LOS,0,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX5,0.740983
+6.75,LOS,0,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX6,0.869374
+6.75,LOS,0,"joint model, both campaigns",USC|6.75|Downey|TX1|RX1,1.022195
+6.75,LOS,0,"joint model, both campaigns",NYU|6.75|LOS|TX1|RX1,2.114779
+6.75,LOS,0,"joint model, both campaigns",NYU|6.75|LOS|TX2|RX1,4.004652
+6.75,LOS,0,"joint model, both campaigns",NYU|6.75|LOS|TX5|RX1,1.111779
+6.75,LOS,0,"joint model, NYU only",USC|6.75|McClintock|TX1|RX5,1.634343
+6.75,LOS,0,"joint model, NYU only",USC|6.75|McClintock|TX1|RX6,1.207810
+6.75,LOS,0,"joint model, NYU only",USC|6.75|Downey|TX1|RX1,1.907373
+6.75,LOS,0,"joint model, NYU only",NYU|6.75|LOS|TX1|RX1,1.588068
+6.75,LOS,0,"joint model, NYU only",NYU|6.75|LOS|TX2|RX1,3.476170
+6.75,LOS,0,"joint model, NYU only",NYU|6.75|LOS|TX5|RX1,1.011026
+6.75,LOS,0,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX5,0.751225
+6.75,LOS,0,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX6,0.868585
+6.75,LOS,0,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX1,1.028427
+6.75,LOS,0,"pooled marginals, no correlation",NYU|6.75|LOS|TX1|RX1,2.094391
+6.75,LOS,0,"pooled marginals, no correlation",NYU|6.75|LOS|TX2|RX1,4.006525
+6.75,LOS,0,"pooled marginals, no correlation",NYU|6.75|LOS|TX5|RX1,1.123171
+6.75,LOS,0,resampled training vectors,USC|6.75|McClintock|TX1|RX5,0.784095
+6.75,LOS,0,resampled training vectors,USC|6.75|McClintock|TX1|RX6,0.991746
+6.75,LOS,0,resampled training vectors,USC|6.75|Downey|TX1|RX1,1.134357
+6.75,LOS,0,resampled training vectors,NYU|6.75|LOS|TX1|RX1,2.147095
+6.75,LOS,0,resampled training vectors,NYU|6.75|LOS|TX2|RX1,4.097058
+6.75,LOS,0,resampled training vectors,NYU|6.75|LOS|TX5|RX1,1.218256
+6.75,LOS,1,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX3,1.645733
+6.75,LOS,1,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX4,1.503405
+6.75,LOS,1,"joint model, both campaigns",NYU|6.75|LOS|TX1|RX2,0.864473
+6.75,LOS,1,"joint model, both campaigns",NYU|6.75|LOS|TX4|RX2,0.709091
+6.75,LOS,1,"joint model, NYU only",USC|6.75|McClintock|TX1|RX3,2.600171
+6.75,LOS,1,"joint model, NYU only",USC|6.75|McClintock|TX1|RX4,2.543982
+6.75,LOS,1,"joint model, NYU only",NYU|6.75|LOS|TX1|RX2,0.858325
+6.75,LOS,1,"joint model, NYU only",NYU|6.75|LOS|TX4|RX2,0.895303
+6.75,LOS,1,"joint model, USC only",USC|6.75|McClintock|TX1|RX3,1.187849
+6.75,LOS,1,"joint model, USC only",USC|6.75|McClintock|TX1|RX4,0.840788
+6.75,LOS,1,"joint model, USC only",NYU|6.75|LOS|TX1|RX2,1.622400
+6.75,LOS,1,"joint model, USC only",NYU|6.75|LOS|TX4|RX2,1.290500
+6.75,LOS,1,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX3,1.643060
+6.75,LOS,1,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX4,1.510398
+6.75,LOS,1,"pooled marginals, no correlation",NYU|6.75|LOS|TX1|RX2,0.857513
+6.75,LOS,1,"pooled marginals, no correlation",NYU|6.75|LOS|TX4|RX2,0.712886
+6.75,LOS,1,equal mixture of the two campaign models,USC|6.75|McClintock|TX1|RX3,1.573612
+6.75,LOS,1,equal mixture of the two campaign models,USC|6.75|McClintock|TX1|RX4,1.372915
+6.75,LOS,1,equal mixture of the two campaign models,NYU|6.75|LOS|TX1|RX2,0.920761
+6.75,LOS,1,equal mixture of the two campaign models,NYU|6.75|LOS|TX4|RX2,0.772958
+6.75,LOS,1,resampled training vectors,USC|6.75|McClintock|TX1|RX3,1.564344
+6.75,LOS,1,resampled training vectors,USC|6.75|McClintock|TX1|RX4,1.358813
+6.75,LOS,1,resampled training vectors,NYU|6.75|LOS|TX1|RX2,0.956535
+6.75,LOS,1,resampled training vectors,NYU|6.75|LOS|TX4|RX2,0.794005
+6.75,LOS,2,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX1,1.557448
+6.75,LOS,2,"joint model, both campaigns",USC|6.75|McClintock|TX1|RX2,1.599789
+6.75,LOS,2,"joint model, both campaigns",NYU|6.75|LOS|TX1|RX3,3.872817
+6.75,LOS,2,"joint model, both campaigns",NYU|6.75|LOS|TX1|RX7,4.326766
+6.75,LOS,2,"joint model, NYU only",USC|6.75|McClintock|TX1|RX1,2.994466
+6.75,LOS,2,"joint model, NYU only",USC|6.75|McClintock|TX1|RX2,2.573721
+6.75,LOS,2,"joint model, NYU only",NYU|6.75|LOS|TX1|RX3,3.397718
+6.75,LOS,2,"joint model, NYU only",NYU|6.75|LOS|TX1|RX7,3.593501
+6.75,LOS,2,"joint model, USC only",USC|6.75|McClintock|TX1|RX1,0.595709
+6.75,LOS,2,"joint model, USC only",USC|6.75|McClintock|TX1|RX2,1.527670
+6.75,LOS,2,"joint model, USC only",NYU|6.75|LOS|TX1|RX3,5.173900
+6.75,LOS,2,"joint model, USC only",NYU|6.75|LOS|TX1|RX7,5.867723
+6.75,LOS,2,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX1,1.593205
+6.75,LOS,2,"pooled marginals, no correlation",USC|6.75|McClintock|TX1|RX2,1.618100
+6.75,LOS,2,"pooled marginals, no correlation",NYU|6.75|LOS|TX1|RX3,3.848544
+6.75,LOS,2,"pooled marginals, no correlation",NYU|6.75|LOS|TX1|RX7,4.314888
+6.75,LOS,2,equal mixture of the two campaign models,USC|6.75|McClintock|TX1|RX1,1.393254
+6.75,LOS,2,equal mixture of the two campaign models,USC|6.75|McClintock|TX1|RX2,1.648757
+6.75,LOS,2,equal mixture of the two campaign models,NYU|6.75|LOS|TX1|RX3,3.883894
+6.75,LOS,2,equal mixture of the two campaign models,NYU|6.75|LOS|TX1|RX7,4.328685
+6.75,LOS,2,resampled training vectors,USC|6.75|McClintock|TX1|RX1,1.396844
+6.75,LOS,2,resampled training vectors,USC|6.75|McClintock|TX1|RX2,1.649664
+6.75,LOS,2,resampled training vectors,NYU|6.75|LOS|TX1|RX3,3.892430
+6.75,LOS,2,resampled training vectors,NYU|6.75|LOS|TX1|RX7,4.377310
+6.75,NLOS,0,"joint model, both campaigns",USC|6.75|Downey|TX1|RX2,1.069434
+6.75,NLOS,0,"joint model, both campaigns",USC|6.75|Downey|TX1|RX3,0.671104
+6.75,NLOS,0,"joint model, both campaigns",USC|6.75|Downey|TX1|RX4,1.204346
+6.75,NLOS,0,"joint model, both campaigns",USC|6.75|Downey|TX1|RX5,1.371664
+6.75,NLOS,0,"joint model, both campaigns",NYU|6.75|NLOS|TX2|RX2,1.970153
+6.75,NLOS,0,"joint model, both campaigns",NYU|6.75|NLOS|TX3|RX1,1.596230
+6.75,NLOS,0,"joint model, both campaigns",NYU|6.75|NLOS|TX3|RX2,1.077149
+6.75,NLOS,0,"joint model, both campaigns",NYU|6.75|NLOS|TX4|RX1,1.316006
+6.75,NLOS,0,"joint model, NYU only",USC|6.75|Downey|TX1|RX2,1.582111
+6.75,NLOS,0,"joint model, NYU only",USC|6.75|Downey|TX1|RX3,1.194384
+6.75,NLOS,0,"joint model, NYU only",USC|6.75|Downey|TX1|RX4,1.922019
+6.75,NLOS,0,"joint model, NYU only",USC|6.75|Downey|TX1|RX5,1.088169
+6.75,NLOS,0,"joint model, NYU only",NYU|6.75|NLOS|TX2|RX2,1.336863
+6.75,NLOS,0,"joint model, NYU only",NYU|6.75|NLOS|TX3|RX1,0.994603
+6.75,NLOS,0,"joint model, NYU only",NYU|6.75|NLOS|TX3|RX2,0.577439
+6.75,NLOS,0,"joint model, NYU only",NYU|6.75|NLOS|TX4|RX1,0.768072
+6.75,NLOS,0,"joint model, USC only",USC|6.75|Downey|TX1|RX2,1.179865
+6.75,NLOS,0,"joint model, USC only",USC|6.75|Downey|TX1|RX3,0.763211
+6.75,NLOS,0,"joint model, USC only",USC|6.75|Downey|TX1|RX4,0.982405
+6.75,NLOS,0,"joint model, USC only",USC|6.75|Downey|TX1|RX5,2.370555
+6.75,NLOS,0,"joint model, USC only",NYU|6.75|NLOS|TX2|RX2,3.275765
+6.75,NLOS,0,"joint model, USC only",NYU|6.75|NLOS|TX3|RX1,2.902667
+6.75,NLOS,0,"joint model, USC only",NYU|6.75|NLOS|TX3|RX2,2.328226
+6.75,NLOS,0,"joint model, USC only",NYU|6.75|NLOS|TX4|RX1,2.567207
+6.75,NLOS,0,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX2,1.047877
+6.75,NLOS,0,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX3,0.678335
+6.75,NLOS,0,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX4,1.220743
+6.75,NLOS,0,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX5,1.364271
+6.75,NLOS,0,"pooled marginals, no correlation",NYU|6.75|NLOS|TX2|RX2,1.992868
+6.75,NLOS,0,"pooled marginals, no correlation",NYU|6.75|NLOS|TX3|RX1,1.641122
+6.75,NLOS,0,"pooled marginals, no correlation",NYU|6.75|NLOS|TX3|RX2,1.124597
+6.75,NLOS,0,"pooled marginals, no correlation",NYU|6.75|NLOS|TX4|RX1,1.339362
+6.75,NLOS,0,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX2,1.087112
+6.75,NLOS,0,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX3,0.683172
+6.75,NLOS,0,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX4,1.155482
+6.75,NLOS,0,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX5,1.432607
+6.75,NLOS,0,equal mixture of the two campaign models,NYU|6.75|NLOS|TX2|RX2,2.012914
+6.75,NLOS,0,equal mixture of the two campaign models,NYU|6.75|NLOS|TX3|RX1,1.654346
+6.75,NLOS,0,equal mixture of the two campaign models,NYU|6.75|NLOS|TX3|RX2,1.159799
+6.75,NLOS,0,equal mixture of the two campaign models,NYU|6.75|NLOS|TX4|RX1,1.372831
+6.75,NLOS,0,resampled training vectors,USC|6.75|Downey|TX1|RX2,1.145623
+6.75,NLOS,0,resampled training vectors,USC|6.75|Downey|TX1|RX3,0.763324
+6.75,NLOS,0,resampled training vectors,USC|6.75|Downey|TX1|RX4,1.165681
+6.75,NLOS,0,resampled training vectors,USC|6.75|Downey|TX1|RX5,1.440292
+6.75,NLOS,0,resampled training vectors,NYU|6.75|NLOS|TX2|RX2,1.927155
+6.75,NLOS,0,resampled training vectors,NYU|6.75|NLOS|TX3|RX1,1.590026
+6.75,NLOS,0,resampled training vectors,NYU|6.75|NLOS|TX3|RX2,1.105151
+6.75,NLOS,0,resampled training vectors,NYU|6.75|NLOS|TX4|RX1,1.319074
+6.75,NLOS,1,"joint model, both campaigns",USC|6.75|Downey|TX1|RX6,1.041780
+6.75,NLOS,1,"joint model, both campaigns",USC|6.75|Downey|TX1|RX7,0.949088
+6.75,NLOS,1,"joint model, both campaigns",USC|6.75|Downey|TX1|RX8,1.272722
+6.75,NLOS,1,"joint model, both campaigns",NYU|6.75|NLOS|TX2|RX3,2.345367
+6.75,NLOS,1,"joint model, both campaigns",NYU|6.75|NLOS|TX3|RX3,1.650361
+6.75,NLOS,1,"joint model, both campaigns",NYU|6.75|NLOS|TX5|RX2,1.057855
+6.75,NLOS,1,"joint model, both campaigns",NYU|6.75|NLOS|TX5|RX3,2.640783
+6.75,NLOS,1,"joint model, NYU only",USC|6.75|Downey|TX1|RX6,1.818070
+6.75,NLOS,1,"joint model, NYU only",USC|6.75|Downey|TX1|RX7,1.185881
+6.75,NLOS,1,"joint model, NYU only",USC|6.75|Downey|TX1|RX8,1.899456
+6.75,NLOS,1,"joint model, NYU only",NYU|6.75|NLOS|TX2|RX3,1.762234
+6.75,NLOS,1,"joint model, NYU only",NYU|6.75|NLOS|TX3|RX3,1.050928
+6.75,NLOS,1,"joint model, NYU only",NYU|6.75|NLOS|TX5|RX2,0.675297
+6.75,NLOS,1,"joint model, NYU only",NYU|6.75|NLOS|TX5|RX3,1.902015
+6.75,NLOS,1,"joint model, USC only",USC|6.75|Downey|TX1|RX6,0.505103
+6.75,NLOS,1,"joint model, USC only",USC|6.75|Downey|TX1|RX7,1.151338
+6.75,NLOS,1,"joint model, USC only",USC|6.75|Downey|TX1|RX8,0.988155
+6.75,NLOS,1,"joint model, USC only",NYU|6.75|NLOS|TX2|RX3,3.329780
+6.75,NLOS,1,"joint model, USC only",NYU|6.75|NLOS|TX3|RX3,2.667919
+6.75,NLOS,1,"joint model, USC only",NYU|6.75|NLOS|TX5|RX2,1.888993
+6.75,NLOS,1,"joint model, USC only",NYU|6.75|NLOS|TX5|RX3,3.768881
+6.75,NLOS,1,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX6,1.076897
+6.75,NLOS,1,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX7,0.952674
+6.75,NLOS,1,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX8,1.289599
+6.75,NLOS,1,"pooled marginals, no correlation",NYU|6.75|NLOS|TX2|RX3,2.346014
+6.75,NLOS,1,"pooled marginals, no correlation",NYU|6.75|NLOS|TX3|RX3,1.695714
+6.75,NLOS,1,"pooled marginals, no correlation",NYU|6.75|NLOS|TX5|RX2,1.088648
+6.75,NLOS,1,"pooled marginals, no correlation",NYU|6.75|NLOS|TX5|RX3,2.674734
+6.75,NLOS,1,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX6,0.966592
+6.75,NLOS,1,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX7,0.973895
+6.75,NLOS,1,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX8,1.248818
+6.75,NLOS,1,equal mixture of the two campaign models,NYU|6.75|NLOS|TX2|RX3,2.351937
+6.75,NLOS,1,equal mixture of the two campaign models,NYU|6.75|NLOS|TX3|RX3,1.665434
+6.75,NLOS,1,equal mixture of the two campaign models,NYU|6.75|NLOS|TX5|RX2,1.087539
+6.75,NLOS,1,equal mixture of the two campaign models,NYU|6.75|NLOS|TX5|RX3,2.641319
+6.75,NLOS,1,resampled training vectors,USC|6.75|Downey|TX1|RX6,0.928907
+6.75,NLOS,1,resampled training vectors,USC|6.75|Downey|TX1|RX7,1.088201
+6.75,NLOS,1,resampled training vectors,USC|6.75|Downey|TX1|RX8,1.250331
+6.75,NLOS,1,resampled training vectors,NYU|6.75|NLOS|TX2|RX3,2.320625
+6.75,NLOS,1,resampled training vectors,NYU|6.75|NLOS|TX3|RX3,1.614066
+6.75,NLOS,1,resampled training vectors,NYU|6.75|NLOS|TX5|RX2,1.102017
+6.75,NLOS,1,resampled training vectors,NYU|6.75|NLOS|TX5|RX3,2.620410
+6.75,NLOS,2,"joint model, both campaigns",USC|6.75|Downey|TX1|RX9,1.600298
+6.75,NLOS,2,"joint model, both campaigns",USC|6.75|Downey|TX1|RX10,2.506264
+6.75,NLOS,2,"joint model, both campaigns",USC|6.75|Downey|TX1|RX11,2.444240
+6.75,NLOS,2,"joint model, both campaigns",NYU|6.75|NLOS|TX1|RX4,1.754238
+6.75,NLOS,2,"joint model, both campaigns",NYU|6.75|NLOS|TX1|RX5,1.694779
+6.75,NLOS,2,"joint model, both campaigns",NYU|6.75|NLOS|TX4|RX4,3.261482
+6.75,NLOS,2,"joint model, NYU only",USC|6.75|Downey|TX1|RX9,3.064446
+6.75,NLOS,2,"joint model, NYU only",USC|6.75|Downey|TX1|RX10,3.748770
+6.75,NLOS,2,"joint model, NYU only",USC|6.75|Downey|TX1|RX11,3.648909
+6.75,NLOS,2,"joint model, NYU only",NYU|6.75|NLOS|TX1|RX4,2.273777
+6.75,NLOS,2,"joint model, NYU only",NYU|6.75|NLOS|TX1|RX5,3.183276
+6.75,NLOS,2,"joint model, NYU only",NYU|6.75|NLOS|TX4|RX4,3.819609
+6.75,NLOS,2,"joint model, USC only",USC|6.75|Downey|TX1|RX9,0.787805
+6.75,NLOS,2,"joint model, USC only",USC|6.75|Downey|TX1|RX10,1.891489
+6.75,NLOS,2,"joint model, USC only",USC|6.75|Downey|TX1|RX11,1.868870
+6.75,NLOS,2,"joint model, USC only",NYU|6.75|NLOS|TX1|RX4,2.008290
+6.75,NLOS,2,"joint model, USC only",NYU|6.75|NLOS|TX1|RX5,0.875905
+6.75,NLOS,2,"joint model, USC only",NYU|6.75|NLOS|TX4|RX4,3.410058
+6.75,NLOS,2,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX9,1.656699
+6.75,NLOS,2,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX10,2.479884
+6.75,NLOS,2,"pooled marginals, no correlation",USC|6.75|Downey|TX1|RX11,2.415410
+6.75,NLOS,2,"pooled marginals, no correlation",NYU|6.75|NLOS|TX1|RX4,1.734979
+6.75,NLOS,2,"pooled marginals, no correlation",NYU|6.75|NLOS|TX1|RX5,1.770218
+6.75,NLOS,2,"pooled marginals, no correlation",NYU|6.75|NLOS|TX4|RX4,3.234651
+6.75,NLOS,2,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX9,1.583261
+6.75,NLOS,2,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX10,2.477596
+6.75,NLOS,2,equal mixture of the two campaign models,USC|6.75|Downey|TX1|RX11,2.416369
+6.75,NLOS,2,equal mixture of the two campaign models,NYU|6.75|NLOS|TX1|RX4,1.798614
+6.75,NLOS,2,equal mixture of the two campaign models,NYU|6.75|NLOS|TX1|RX5,1.686833
+6.75,NLOS,2,equal mixture of the two campaign models,NYU|6.75|NLOS|TX4|RX4,3.272563
+6.75,NLOS,2,resampled training vectors,USC|6.75|Downey|TX1|RX9,1.619239
+6.75,NLOS,2,resampled training vectors,USC|6.75|Downey|TX1|RX10,2.621470
+6.75,NLOS,2,resampled training vectors,USC|6.75|Downey|TX1|RX11,2.558052
+6.75,NLOS,2,resampled training vectors,NYU|6.75|NLOS|TX1|RX4,1.823390
+6.75,NLOS,2,resampled training vectors,NYU|6.75|NLOS|TX1|RX5,1.694399
+6.75,NLOS,2,resampled training vectors,NYU|6.75|NLOS|TX4|RX4,3.313765
